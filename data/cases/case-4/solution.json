@@ -1,0 +1,11 @@
+{
+  "culpritId": "case-4-sus-5",
+  "culpritName": "Edwin Marsh",
+  "explanation": "Edwin Marsh, the insurance adjuster, killed Fontana. Marsh authorised every inflated valuation and his signature was found in the tool-room log the night before the death — he signed out the bolt cutter. His \"family emergency\" alibi is contradicted by his phone pinging local towers all evening. Camille Reyes's inventory note was an honest discovery, not a cover; her suspicion score reflects over-caution, not guilt.",
+  "keyClues": [
+    "Marsh's signature in the tool-room log the night before the death",
+    "Bolt cutter from the gallery tool room used on the safety chain",
+    "Marsh's phone pinged local towers during his claimed \"family emergency\"",
+    "Marsh authorised all six inflated valuations"
+  ]
+}

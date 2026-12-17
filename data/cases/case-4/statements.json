@@ -1,0 +1,38 @@
+[
+  {
+    "id": "case-4-st-1",
+    "caseId": "case-4",
+    "speaker": "Edwin Marsh",
+    "speakerType": "suspect",
+    "statement": "The valuations were consistent with market comparables. My signature is the most forged signature in this county. A family emergency — my phone does not prove where I was.",
+    "context": "First interview, counsel present",
+    "recordedDate": "2026-11-10"
+  },
+  {
+    "id": "case-4-st-2",
+    "caseId": "case-4",
+    "speaker": "Camille Reyes",
+    "speakerType": "witness",
+    "statement": "The serial numbers were wrong. I flagged it the same hour, in writing. Marsh told me to re-file the inventory under \"miscellaneous\". I refused.",
+    "context": "Formal witness statement",
+    "recordedDate": "2026-11-09"
+  },
+  {
+    "id": "case-4-st-3",
+    "caseId": "case-4",
+    "speaker": "Adele Fontana",
+    "speakerType": "suspect",
+    "statement": "Aurelio could not keep quiet. That is not a weakness — it is why I married him. Whoever silenced him knew about the monograms. I did not.",
+    "context": "Interview by phone from Lyon",
+    "recordedDate": "2026-11-11"
+  },
+  {
+    "id": "case-4-st-4",
+    "caseId": "case-4",
+    "speaker": "Anton Krail",
+    "speakerType": "suspect",
+    "statement": "I buy art. I do not authenticate it. I never met Fontana.",
+    "context": "Interview, counsel present, Vienna",
+    "recordedDate": "2026-11-13"
+  }
+]

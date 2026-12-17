@@ -1,0 +1,93 @@
+[
+  {
+    "id": "case-1-ev-1",
+    "caseId": "case-1",
+    "name": "Shredded ledger page",
+    "description": "A torn page from Thorne's personal ledger showing PALLAS HOLDINGS wire records, clutched in the victim's hand.",
+    "discoveryLocation": "Helios vault, third floor",
+    "discoveryDate": "2026-09-02",
+    "connectedPerson": "Marcus Thorne",
+    "importance": "critical",
+    "relatedSuspectId": "case-1-sus-2",
+    "supportType": "supports",
+    "hiddenClue": "The page lists four wires — each co-signed by Victor Salazar."
+  },
+  {
+    "id": "case-1-ev-2",
+    "caseId": "case-1",
+    "name": "Elevator access log",
+    "description": "Vault elevator badge records for the night of the death.",
+    "discoveryLocation": "Server room, Helios HQ",
+    "discoveryDate": "2026-09-03",
+    "connectedPerson": "Building security",
+    "importance": "critical",
+    "relatedSuspectId": "case-1-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "Salazar's badge at 21:28 — two minutes before the vault opened. He said he never went up."
+  },
+  {
+    "id": "case-1-ev-3",
+    "caseId": "case-1",
+    "name": "Cufflink under the desk",
+    "description": "A monogrammed platinum cufflink discovered beneath the vault desk during forensic sweep.",
+    "discoveryLocation": "Helios vault, under desk",
+    "discoveryDate": "2026-09-04",
+    "connectedPerson": "Victor Salazar (monogram)",
+    "importance": "high",
+    "relatedSuspectId": "case-1-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "Engraved \"V.S.\" — matches the pair Salazar wore to the dinner."
+  },
+  {
+    "id": "case-1-ev-4",
+    "caseId": "case-1",
+    "name": "Vault timer record",
+    "description": "The vault's mechanical timer shows the door opened at 21:30 and re-locked from outside.",
+    "discoveryLocation": "Helios vault door",
+    "discoveryDate": "2026-09-02",
+    "connectedPerson": "Vault manufacturer",
+    "importance": "high",
+    "relatedSuspectId": "case-1-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "Re-locked from outside means the killer had a key AND left the building alive."
+  },
+  {
+    "id": "case-1-ev-5",
+    "caseId": "case-1",
+    "name": "Dinner guest statements",
+    "description": "Two harbour authority guests confirm Salazar left the dinner before dessert — around 21:15.",
+    "discoveryLocation": "Harbour authority",
+    "discoveryDate": "2026-09-05",
+    "connectedPerson": "Dinner guests",
+    "importance": "high",
+    "relatedSuspectId": "case-1-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "The vault is a 12-minute walk from the dinner venue. He had time."
+  },
+  {
+    "id": "case-1-ev-6",
+    "caseId": "case-1",
+    "name": "Moreau's keycard log",
+    "description": "Building keycard records placing Moreau at the Rue Verlaine office until 23:40.",
+    "discoveryLocation": "Rue Verlaine office",
+    "discoveryDate": "2026-09-06",
+    "connectedPerson": "Lena Moreau",
+    "importance": "medium",
+    "relatedSuspectId": "case-1-sus-2",
+    "supportType": "supports",
+    "hiddenClue": "The wires moved at 21:30 — Moreau was still at work when the vault opened."
+  },
+  {
+    "id": "case-1-ev-7",
+    "caseId": "case-1",
+    "name": "Night janitor's photograph",
+    "description": "Camille Reyes photographed the vault door before calling security, timestamped 05:51.",
+    "discoveryLocation": "Night janitor's phone",
+    "discoveryDate": "2026-09-07",
+    "connectedPerson": "Camille Reyes",
+    "importance": "medium",
+    "relatedSuspectId": "case-1-sus-6",
+    "supportType": "supports",
+    "hiddenClue": "The photo shows the vault light on — confirming the body was fresh at discovery."
+  }
+]

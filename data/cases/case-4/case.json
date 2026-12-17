@@ -1,0 +1,24 @@
+{
+  "id": "case-4",
+  "title": "The Greywall Forgeries",
+  "codename": "OPERATION GREY-WALLOP",
+  "status": "active",
+  "priority": "medium",
+  "classification": "CONFIDENTIAL",
+  "incident": "Serial art forgery ring replacing originals with high-grade replicas during transit insurance scans. Six paintings confirmed swapped; the gallery's chief restorer was found dead beneath the restoration scaffold.",
+  "location": "Greywall Gallery, Restoration Wing",
+  "incidentDate": "2026-11-07",
+  "initialReport": "Fontana was found beneath the restoration scaffold at 07:15 by the first cleaning staff. Initially treated as an accident, but the scaffold's safety chain was found unlatched — cut, not unfastened. His personal restoration journal is missing from his locked desk.",
+  "leadInvestigator": "S. Brandt",
+  "progress": 22,
+  "lastActivity": "Yesterday",
+  "keyQuestion": "Who cut the scaffold chain and killed Aurelio Fontana?",
+  "hints": [
+    "The safety chain was cut with a bolt cutter from the gallery's own tool room — only staff with tool-room access are suspects.",
+    "Fontana told the director he \"could not keep quiet\" about inventory inconsistencies — he was about to expose the forgery ring.",
+    "The missing restoration journal would have identified every swap. The person who signed Fontana's tool-room log the night before died is the one who took it."
+  ],
+  "opened": "2026-11-07",
+  "summary": "Serial art forgery network replacing originals with high-grade replicas during transit. Chief restorer found dead beneath a cut scaffold — silenced before he could expose the ring.",
+  "backstory": "Fontana had begun dating each restoration with a personal monogram hidden in the paint — a habit that made the swaps detectable. Someone in the gallery knew and needed him gone before the next audit."
+}

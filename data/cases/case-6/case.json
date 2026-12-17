@@ -1,0 +1,24 @@
+{
+  "id": "case-6",
+  "title": "The Velvet Poisoning",
+  "codename": "OPERATION VELVET-VEIL",
+  "status": "active",
+  "priority": "critical",
+  "classification": "TOP SECRET",
+  "incident": "Restaurateur and food critic Celeste Duval died mid-meal at her own restaurant during a private tasting of a new menu. Initial toxicaology suggests aconitine poisoning, a rare and fast-acting plant toxin.",
+  "location": "Restaurant Céleste, Private Dining Room",
+  "incidentDate": "2026-12-06",
+  "initialReport": "Duval collapsed 12 minutes into the tasting, alone at the table except for the sous-chef who served her. The dish was plated from the same batch served to two tasters who are fine. A aconitine residue was found in her wine glass only — not the food.",
+  "leadInvestigator": "A. Kessler",
+  "progress": 35,
+  "lastActivity": "40 min ago",
+  "keyQuestion": "Who poisoned Celeste Duval's wine?",
+  "hints": [
+    "The poison was in the wine glass, not the food — whoever handled the wine service is the suspect, not the cook.",
+    "Duval was about to publish a review that would close the restaurant of the person who served her that night.",
+    "Aconitine is a plant toxin — the killer grew it or bought it from the market; the gardener's missing delivery receipt matches the poison batch."
+  ],
+  "opened": "2026-12-06",
+  "summary": "Celebrity chef and critic dies of aconitine poisoning during a private tasting in her own restaurant. The toxin was in the wine, not the food.",
+  "backstory": "Duval's unpublished review slate for the month named one restaurant she intended to \"destroy\". She had also recently cut her sommelier out of a planned expansion — a bitter rivalry with a professional sting."
+}

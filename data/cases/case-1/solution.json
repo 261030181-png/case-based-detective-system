@@ -1,0 +1,11 @@
+{
+  "culpritId": "case-1-sus-1",
+  "culpritName": "Victor Salazar",
+  "explanation": "Victor Salazar, the shipping magnate, killed Thorne. Thorne had discovered the PALLAS HOLDINGS embezzlement and was preparing to hand the ledger to investigators. Salazar had vault access (elevator log 21:28), his cufflink was found at the scene, and his story about leaving early is contradicted by two dinner guests and the vault timer. Lena Moreau's suspicious \"insurance copies\" and the courier's wiped phone were red herrings — both were following Salazar's orders, not acting alone.",
+  "keyClues": [
+    "Elevator log places Salazar at the vault at 21:28",
+    "Salazar's cufflink found under the vault desk",
+    "Thorne was holding the PALLAS transfer records when killed",
+    "Two dinner guests contradict Salazar's early-departure claim"
+  ]
+}

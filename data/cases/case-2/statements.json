@@ -1,0 +1,38 @@
+[
+  {
+    "id": "case-2-st-1",
+    "caseId": "case-2",
+    "speaker": "Sister Magdalene Ruth",
+    "speakerType": "witness",
+    "statement": "At twenty-two to seven I heard a thud and a door. There was a man in the stairwell at twenty to eleven — a delivery man, tall, carrying something heavy.",
+    "context": "Formal witness statement, diary produced",
+    "recordedDate": "2026-10-19"
+  },
+  {
+    "id": "case-2-st-2",
+    "caseId": "case-2",
+    "speaker": "Darius Cole",
+    "speakerType": "suspect",
+    "statement": "I delivered a package to her building. That is all. My phone? Wiped. People wipe phones. I want my lawyer.",
+    "context": "Interview, counsel present, interview terminated",
+    "recordedDate": "2026-10-21"
+  },
+  {
+    "id": "case-2-st-3",
+    "caseId": "case-2",
+    "speaker": "Tobias Grimley",
+    "speakerType": "suspect",
+    "statement": "I do keys, not people. Miss Whitmore complained about the pipes. I fixed the pipes.",
+    "context": "Voluntary interview",
+    "recordedDate": "2026-10-20"
+  },
+  {
+    "id": "case-2-st-4",
+    "caseId": "case-2",
+    "speaker": "Felix Grant",
+    "speakerType": "suspect",
+    "statement": "Dana was going to burn this city down with that testimony. I wanted the exclusive, not the aftermath.",
+    "context": "Newsroom interview",
+    "recordedDate": "2026-10-22"
+  }
+]

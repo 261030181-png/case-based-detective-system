@@ -1,0 +1,62 @@
+[
+  {
+    "id": "case-6-tl-1",
+    "caseId": "case-6",
+    "date": "2026-11-15",
+    "time": "09:00",
+    "title": "Duval cuts Lavelle from expansion",
+    "description": "Duval removes Lavelle from the £2M expansion deal, three weeks before the death.",
+    "kind": "status",
+    "peopleInvolved": "Celeste Duval, Marguerite Lavelle"
+  },
+  {
+    "id": "case-6-tl-2",
+    "caseId": "case-6",
+    "date": "2026-12-03",
+    "time": "11:30",
+    "title": "Monkshood purchased",
+    "description": "Lavelle buys a \"decorative monkshood bouquet\" from Amara Ndiaye's market stall.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Marguerite Lavelle, Amara Ndiaye"
+  },
+  {
+    "id": "case-6-tl-3",
+    "caseId": "case-6",
+    "date": "2026-12-06",
+    "time": "10:00",
+    "title": "Lavelle overrides wine pairing",
+    "description": "Lavelle changes the service plan, putting herself personally on the tasting wine service.",
+    "kind": "incident",
+    "peopleInvolved": "Marguerite Lavelle, Rafael Ortiz"
+  },
+  {
+    "id": "case-6-tl-4",
+    "caseId": "case-6",
+    "date": "2026-12-06",
+    "time": "19:48",
+    "title": "Tasting begins",
+    "description": "Duval begins tasting Ortiz's new menu. Lavelle pours the wine.",
+    "kind": "status",
+    "peopleInvolved": "Celeste Duval, Marguerite Lavelle"
+  },
+  {
+    "id": "case-6-tl-5",
+    "caseId": "case-6",
+    "date": "2026-12-06",
+    "time": "20:00",
+    "title": "Duval collapses",
+    "description": "Twelve minutes into the tasting, Duval collapses. Aconitine acts fast.",
+    "kind": "incident",
+    "peopleInvolved": "Celeste Duval"
+  },
+  {
+    "id": "case-6-tl-6",
+    "caseId": "case-6",
+    "date": "2026-12-06",
+    "time": "20:22",
+    "title": "Death confirmed",
+    "description": "Duval is pronounced dead at the scene. The investigation into the poisoning begins.",
+    "kind": "status",
+    "peopleInvolved": "Police, kitchen staff"
+  }
+]

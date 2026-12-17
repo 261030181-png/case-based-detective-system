@@ -1,0 +1,62 @@
+[
+  {
+    "id": "case-4-tl-1",
+    "caseId": "case-4",
+    "date": "2026-11-05",
+    "time": "10:00",
+    "title": "Fontana tells director he cannot stay quiet",
+    "description": "Fontana informs the gallery director about the monogram habit and the inventory inconsistencies.",
+    "kind": "status",
+    "peopleInvolved": "Aurelio Fontana, gallery director"
+  },
+  {
+    "id": "case-4-tl-2",
+    "caseId": "case-4",
+    "date": "2026-11-06",
+    "time": "19:30",
+    "title": "Marsh signs out bolt cutter",
+    "description": "Edwin Marsh signs the gallery tool-room log, taking a bolt cutter. He does not return it that night.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Edwin Marsh"
+  },
+  {
+    "id": "case-4-tl-3",
+    "caseId": "case-4",
+    "date": "2026-11-06",
+    "time": "21:00",
+    "title": "Scaffold chain cut",
+    "description": "Estimated time the scaffold safety chain was cut, based on tool marks and paint oxidation.",
+    "kind": "incident",
+    "peopleInvolved": "Unknown"
+  },
+  {
+    "id": "case-4-tl-4",
+    "caseId": "case-4",
+    "date": "2026-11-07",
+    "time": "07:15",
+    "title": "Fontana found dead",
+    "description": "Cleaning staff find Fontana beneath the cut scaffold. Initially treated as an accident.",
+    "kind": "incident",
+    "peopleInvolved": "Cleaning staff, police"
+  },
+  {
+    "id": "case-4-tl-5",
+    "caseId": "case-4",
+    "date": "2026-11-08",
+    "time": "11:00",
+    "title": "Tool-room log examined",
+    "description": "Investigators discover Marsh's signature in the tool-room log the night before the death.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Police, Edwin Marsh"
+  },
+  {
+    "id": "case-4-tl-6",
+    "caseId": "case-4",
+    "date": "2026-11-09",
+    "time": "14:30",
+    "title": "Reyes's photograph surfaced",
+    "description": "Camille Reyes's photograph of the tool-room log is formally provided to investigators.",
+    "kind": "evidence",
+    "peopleInvolved": "Camille Reyes"
+  }
+]

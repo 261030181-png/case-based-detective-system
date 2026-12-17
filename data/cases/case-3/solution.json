@@ -1,0 +1,11 @@
+{
+  "culpritId": "case-3-sus-4",
+  "culpritName": "Iris Novak",
+  "explanation": "Iris Novak, the data centre supervisor, installed the relay. Her badge was used twice in the same second (tailgating), the relay firmware carried Czech comments matching her background, and her \"leave\" coincides exactly with the eleven-day exfiltration window. Edwin Marsh's forged signature and Salazar's PALLAS wires belong to other cases. Novak's IT complaint about \"badge glitches\" was her cover — she filed it AFTER the first exfiltration to explain any logs.",
+  "keyClues": [
+    "Novak's badge shows two entries in the same second (tailgating)",
+    "Relay firmware source contains Czech comments matching her background",
+    "Novak's \"leave\" coincides with the 11-day exfiltration window",
+    "Novak's IT complaint about badge glitches was filed AFTER the first breach"
+  ]
+}

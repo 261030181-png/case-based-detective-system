@@ -1,0 +1,24 @@
+{
+  "id": "case-2",
+  "title": "The Nightvale Disappearance",
+  "codename": "OPERATION NOVA-VULCAN",
+  "status": "active",
+  "priority": "high",
+  "classification": "RESTRICTED",
+  "incident": "Financial auditor Dana Whitmore vanished from her apartment 14 hours before she was scheduled to testify about city procurement fraud. Blood residue and a broken fingernail found on the stairwell railing.",
+  "location": "Apartment 6C, Nightvale Heights, Dock Ward",
+  "incidentDate": "2026-10-17",
+  "initialReport": "Whitmore missed her 09:00 testimony. At 22:47 the previous night a neighbour heard a \"loud thud and a door\" from her stairwell. Her apartment shows signs of a rushed search — sofa cushions slashed, filing cabinet overturned, but nothing of obvious value taken. Her work laptop is missing.",
+  "leadInvestigator": "M. Okafor",
+  "progress": 41,
+  "lastActivity": "2 h ago",
+  "keyQuestion": "Who made Dana Whitmore disappear the night before her testimony?",
+  "hints": [
+    "Nothing of value was stolen except the laptop — the killer was searching for the testimony draft, not money.",
+    "Whitmore's neighbour saw a \"delivery man\" in the stairwell at 22:40 — Cole's courier uniform was found torn in the stairwell bin.",
+    "The burner phone signed for by Cole was never scanned at its destination — he delivered it to himself."
+  ],
+  "opened": "2026-10-17",
+  "summary": "Auditor disappears hours before scheduled testimony on procurement fraud. Apartment searched, work laptop taken, blood evidence on the stairwell railing.",
+  "backstory": "Whitmore had told her sister on the phone that \"if anything happens, look at the courier logs\". The procurer of the burner phone used to deliver to her building every Tuesday."
+}

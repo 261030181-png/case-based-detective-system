@@ -1,0 +1,24 @@
+{
+  "id": "case-1",
+  "title": "The Helios Ledger",
+  "codename": "OPERATION OSCAR-SIERRA",
+  "status": "active",
+  "priority": "critical",
+  "classification": "TOP SECRET",
+  "incident": "Embezzlement of $4.2M through shell companies, discovered during a routine audit at Helios Shipping Group. The chief financial officer was found dead in the company vault the morning the theft was reported.",
+  "location": "Helios Shipping Group HQ, Pier District, East Docks",
+  "incidentDate": "2026-09-02",
+  "initialReport": "Thorne was discovered by the night janitor at 05:50, locked inside the third-floor vault with a head wound and a shredded ledger page in his hand. The vault timer shows it was opened legitimately at 21:30 and re-locked from outside. $4.2M is missing across four wire transfers.",
+  "leadInvestigator": "A. Kessler",
+  "progress": 68,
+  "lastActivity": "12 min ago",
+  "keyQuestion": "Who killed Marcus Thorne and took the Helios ledger?",
+  "hints": [
+    "The vault timer shows the vault was opened at 21:30 with a valid keycard — only three people had vault access. The night janitor entered at 05:50 and is not your culprit.",
+    "The shredded ledger page in Thorne's hand matches the PALLAS HOLDINGS transfer records — he was confronting someone about the transfers when he was killed.",
+    "Salazar's cufflink was found under the vault desk. He claims he never went up to the vault that night — but the elevator log records his badge at 21:28."
+  ],
+  "opened": "2026-09-02",
+  "summary": "Embezzlement ring funnelling $4.2M through the shell company PALLAS HOLDINGS inside the Helios shipping group. CFO Marcus Thorne found dead in the company vault the same morning the theft surfaced.",
+  "backstory": "It began with an anonymous parcel: a printed ledger of every PALLAS HOLDINGS wire, mailed to the division with no return address. The ledger names dates, amounts and two signatures — one belonging to the victim. The other signature belongs to his killer."
+}

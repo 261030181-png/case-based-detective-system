@@ -1,0 +1,62 @@
+[
+  {
+    "id": "case-1-tl-1",
+    "caseId": "case-1",
+    "date": "2026-09-02",
+    "time": "17:00",
+    "title": "Thorne requests the PALLAS records",
+    "description": "Thorne asks Moreau for a full reconciliation of the PALLAS HOLDINGS account, apparently dissatisfied with her answers.",
+    "kind": "incident",
+    "peopleInvolved": "Marcus Thorne, Lena Moreau"
+  },
+  {
+    "id": "case-1-tl-2",
+    "caseId": "case-1",
+    "date": "2026-09-02",
+    "time": "20:00",
+    "title": "Harbour authority dinner begins",
+    "description": "Salazar attends the annual harbour dinner. Two guests later confirm he leaves before dessert.",
+    "kind": "status",
+    "peopleInvolved": "Victor Salazar, dinner guests"
+  },
+  {
+    "id": "case-1-tl-3",
+    "caseId": "case-1",
+    "date": "2026-09-02",
+    "time": "21:28",
+    "title": "Salazar's badge at the vault elevator",
+    "description": "Elevator log records Salazar's badge entering the vault corridor — contradicting his later statement.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Victor Salazar"
+  },
+  {
+    "id": "case-1-tl-4",
+    "caseId": "case-1",
+    "date": "2026-09-02",
+    "time": "21:30",
+    "title": "Vault opens; Thorne confronted",
+    "description": "The vault timer records the door opening. Forensics believe Thorne was confronted about the ledger and struck.",
+    "kind": "incident",
+    "peopleInvolved": "Marcus Thorne, unknown assailant"
+  },
+  {
+    "id": "case-1-tl-5",
+    "caseId": "case-1",
+    "date": "2026-09-02",
+    "time": "21:31",
+    "title": "Four PALLAS wires move",
+    "description": "The $4.2M in four transfers leaves the company accounts to the shell.",
+    "kind": "evidence",
+    "peopleInvolved": "Unknown"
+  },
+  {
+    "id": "case-1-tl-6",
+    "caseId": "case-1",
+    "date": "2026-09-03",
+    "time": "05:50",
+    "title": "Body discovered",
+    "description": "Camille Reyes finds Thorne in the vault with a head wound and the shredded ledger page.",
+    "kind": "status",
+    "peopleInvolved": "Camille Reyes, security"
+  }
+]

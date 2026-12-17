@@ -1,0 +1,80 @@
+[
+  {
+    "id": "case-3-ev-1",
+    "caseId": "case-3",
+    "name": "Malicious relay firmware",
+    "description": "The relay device recovered from rack R-42, containing firmware that exfiltrated schematics for eleven days.",
+    "discoveryLocation": "Campus B, rack R-42",
+    "discoveryDate": "2026-08-11",
+    "connectedPerson": "Unknown installer",
+    "importance": "critical",
+    "relatedSuspectId": "case-3-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "Firmware source comments are in Czech, matching Novak's dialect specifically."
+  },
+  {
+    "id": "case-3-ev-2",
+    "caseId": "case-3",
+    "name": "Badge log with tailgating",
+    "description": "Badge records show two entries in the same second at the R-42 door — classic tailgating.",
+    "discoveryLocation": "Access control server",
+    "discoveryDate": "2026-08-12",
+    "connectedPerson": "Iris Novak",
+    "importance": "critical",
+    "relatedSuspectId": "case-3-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "The second badge belongs to Pavel Hrubý — the head of physical security."
+  },
+  {
+    "id": "case-3-ev-3",
+    "caseId": "case-3",
+    "name": "Hrubý's 40-minute gap",
+    "description": "Gatehouse camera shows Pavel Hrubý leaving his post for 40 minutes on the install night.",
+    "discoveryLocation": "Campus B gatehouse",
+    "discoveryDate": "2026-08-13",
+    "connectedPerson": "Pavel Hrubý",
+    "importance": "critical",
+    "relatedSuspectId": "case-3-sus-2",
+    "supportType": "contradicts",
+    "hiddenClue": "His master key signed into R-42 during exactly those 40 minutes."
+  },
+  {
+    "id": "case-3-ev-4",
+    "caseId": "case-3",
+    "name": "Novak's IT complaint (filed late)",
+    "description": "Novak's complaint about \"badge glitches\" was filed the day AFTER the first exfiltration, not before.",
+    "discoveryLocation": "IT helpdesk records",
+    "discoveryDate": "2026-08-14",
+    "connectedPerson": "Iris Novak",
+    "importance": "high",
+    "relatedSuspectId": "case-3-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "An accomplice would stay quiet — the complaint was cover, not a cry for help."
+  },
+  {
+    "id": "case-3-ev-5",
+    "caseId": "case-3",
+    "name": "Voss credentials download",
+    "description": "Dr. Astrid Voss's credentials were used to download a second copy of the schematics from inside Campus B.",
+    "discoveryLocation": "Data access logs",
+    "discoveryDate": "2026-08-15",
+    "connectedPerson": "Dr. Astrid Voss",
+    "importance": "high",
+    "relatedSuspectId": "case-3-sus-3",
+    "supportType": "contradicts",
+    "hiddenClue": "The download came from inside Campus B while Voss was in Brussels — her credentials were reused."
+  },
+  {
+    "id": "case-3-ev-6",
+    "caseId": "case-3",
+    "name": "Brandt's €40,000 payment",
+    "description": "Sofia Brandt received a payment of exactly €40,000 the week after the breach — her exact debt.",
+    "discoveryLocation": "Bank records",
+    "discoveryDate": "2026-08-20",
+    "connectedPerson": "Sofia Brandt",
+    "importance": "high",
+    "relatedSuspectId": "case-3-sus-5",
+    "supportType": "supports",
+    "hiddenClue": "The paying account matches the burner phone delivery account from the Nightvale case."
+  }
+]

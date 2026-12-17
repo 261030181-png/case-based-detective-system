@@ -1,0 +1,38 @@
+[
+  {
+    "id": "case-1-st-1",
+    "caseId": "case-1",
+    "speaker": "Victor Salazar",
+    "speakerType": "suspect",
+    "statement": "I signed what the accountants put in front of me. Thorne came to me that afternoon agitated about \"irregular wires\" — I told him to take it up with the board.",
+    "context": "First interview, in the presence of counsel",
+    "recordedDate": "2026-09-03"
+  },
+  {
+    "id": "case-1-st-2",
+    "caseId": "case-1",
+    "speaker": "Lena Moreau",
+    "speakerType": "suspect",
+    "statement": "I was told the numbers were reconciled. If you want the man at the top, follow the PALLAS wires — not me.",
+    "context": "Voluntary interview, no counsel present",
+    "recordedDate": "2026-09-04"
+  },
+  {
+    "id": "case-1-st-3",
+    "caseId": "case-1",
+    "speaker": "Camille Reyes",
+    "speakerType": "witness",
+    "statement": "The vault light was on when I came in. Mr Thorne never worked that late — he was always gone by seven. The ledger page was still in his hand.",
+    "context": "Formal witness statement, day of discovery",
+    "recordedDate": "2026-09-02"
+  },
+  {
+    "id": "case-1-st-4",
+    "caseId": "case-1",
+    "speaker": "Harbour authority dinner guest",
+    "speakerType": "witness",
+    "statement": "Mr Salazar left before the dessert course. I remember because he took a phone call and did not return.",
+    "context": "Preliminary witness canvass",
+    "recordedDate": "2026-09-05"
+  }
+]

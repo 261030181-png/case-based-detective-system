@@ -1,0 +1,93 @@
+[
+  {
+    "id": "case-6-ev-1",
+    "caseId": "case-6",
+    "name": "Wine glass with aconitine residue",
+    "description": "Duval's wine glass tested positive for aconitine; her plate and the shared dishes tested negative.",
+    "discoveryLocation": "Private dining room table",
+    "discoveryDate": "2026-12-06",
+    "connectedPerson": "Celeste Duval",
+    "importance": "critical",
+    "relatedSuspectId": "case-6-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "Only the glass — not the bottle — means the poison was added at service or at the table."
+  },
+  {
+    "id": "case-6-ev-2",
+    "caseId": "case-6",
+    "name": "Lavelle's monkshood receipt",
+    "description": "A market receipt for a \"decorative monkshood bouquet\" in Lavelle's name, dated three days before the death.",
+    "discoveryLocation": "Market stall receipts book",
+    "discoveryDate": "2026-12-09",
+    "connectedPerson": "Marguerite Lavelle",
+    "importance": "critical",
+    "relatedSuspectId": "case-6-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "The receipt book has Lavelle's restaurant office number next to the sale."
+  },
+  {
+    "id": "case-6-ev-3",
+    "caseId": "case-6",
+    "name": "Expansion betrayal correspondence",
+    "description": "Emails showing Duval publicly removed Lavelle from the £2M expansion deal three weeks before the death.",
+    "discoveryLocation": "Restaurant email server",
+    "discoveryDate": "2026-12-08",
+    "connectedPerson": "Celeste Duval, Marguerite Lavelle",
+    "importance": "high",
+    "relatedSuspectId": "case-6-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "Lavelle's reply: \"A dagger served chilled, Celeste. I do not forget.\""
+  },
+  {
+    "id": "case-6-ev-4",
+    "caseId": "case-6",
+    "name": "Lavelle's service pairing override",
+    "description": "Lavelle overrode the sous-chef's original wine pairing the morning of the tasting, forcing a service change.",
+    "discoveryLocation": "Kitchen service dockets",
+    "discoveryDate": "2026-12-07",
+    "connectedPerson": "Marguerite Lavelle",
+    "importance": "high",
+    "relatedSuspectId": "case-6-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "The override put Lavelle personally on the wine service for the tasting."
+  },
+  {
+    "id": "case-6-ev-5",
+    "caseId": "case-6",
+    "name": "Line cook testimonies",
+    "description": "Three line cooks confirm Rafael Ortiz never left the kitchen pass during the tasting service.",
+    "discoveryLocation": "Restaurant Céleste kitchen",
+    "discoveryDate": "2026-12-07",
+    "connectedPerson": "Rafael Ortiz",
+    "importance": "medium",
+    "relatedSuspectId": "case-6-sus-2",
+    "supportType": "supports",
+    "hiddenClue": "The food was plated from the same batch served to two other tasters who are unharmed."
+  },
+  {
+    "id": "case-6-ev-6",
+    "caseId": "case-6",
+    "name": "Fabron's contingency partnership",
+    "description": "A \"contingency partnership\" document naming Lavelle as head sommelier, dated the day before the death.",
+    "discoveryLocation": "Colette Fabron's lawyer files",
+    "discoveryDate": "2026-12-10",
+    "connectedPerson": "Colette Fabron",
+    "importance": "high",
+    "relatedSuspectId": "case-6-sus-4",
+    "supportType": "contradicts",
+    "hiddenClue": "The document benefits Lavelle directly — suggesting Fabron knew Lavelle planned something."
+  },
+  {
+    "id": "case-6-ev-7",
+    "caseId": "case-6",
+    "name": "Hale's anonymous tip",
+    "description": "Bastien Hale received an anonymous tip about the tasting two days before it happened — a tip he ignored.",
+    "discoveryLocation": "Hale's email",
+    "discoveryDate": "2026-12-10",
+    "connectedPerson": "Bastien Hale",
+    "importance": "medium",
+    "relatedSuspectId": "case-6-sus-3",
+    "supportType": "supports",
+    "hiddenClue": "The tip read: \"Watch the wine, not the food.\" He thought it was a prank."
+  }
+]

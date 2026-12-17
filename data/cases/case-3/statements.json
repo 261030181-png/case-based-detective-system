@@ -1,0 +1,38 @@
+[
+  {
+    "id": "case-3-st-1",
+    "caseId": "case-3",
+    "speaker": "Iris Novak",
+    "speakerType": "suspect",
+    "statement": "I was in Prague with my sister. Someone copied my badge. Check the tailgating on the logs — two people went through, not one.",
+    "context": "Interview, suspended pending counsel",
+    "recordedDate": "2026-09-30"
+  },
+  {
+    "id": "case-3-st-2",
+    "caseId": "case-3",
+    "speaker": "Pavel Hrubý",
+    "speakerType": "suspect",
+    "statement": "My master key opens every rack room on campus. That is the job. I reported the badge anomaly to IT the next morning, as procedure demands.",
+    "context": "Voluntary interview",
+    "recordedDate": "2026-08-14"
+  },
+  {
+    "id": "case-3-st-3",
+    "caseId": "case-3",
+    "speaker": "Dr. Astrid Voss",
+    "speakerType": "suspect",
+    "statement": "I wrote those schematics. I do not need to steal them — I have the originals on my desk.",
+    "context": "Telephone interview from Brussels",
+    "recordedDate": "2026-08-15"
+  },
+  {
+    "id": "case-3-st-4",
+    "caseId": "case-3",
+    "speaker": "Sofia Brandt",
+    "speakerType": "suspect",
+    "statement": "I heard humming from R-42 and reported it. Three days later someone raids my rack and I am a suspect?",
+    "context": "Interview, night shift",
+    "recordedDate": "2026-08-16"
+  }
+]

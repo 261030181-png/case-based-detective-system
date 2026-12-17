@@ -1,0 +1,38 @@
+[
+  {
+    "id": "case-6-st-1",
+    "caseId": "case-6",
+    "speaker": "Marguerite Lavelle",
+    "speakerType": "suspect",
+    "statement": "I poured the wine as I have poured it a thousand times. Celeste trusted me with every glass. Someone poisoned her — it was not the wine, it cannot have been the wine.",
+    "context": "First interview, counsel present",
+    "recordedDate": "2026-12-07"
+  },
+  {
+    "id": "case-6-st-2",
+    "caseId": "case-6",
+    "speaker": "Rafael Ortiz",
+    "speakerType": "suspect",
+    "statement": "She tasted my dish and smiled. That smile was my career. Twelve minutes later she was dying and I am holding the pan.",
+    "context": "Interview, kitchen staff present",
+    "recordedDate": "2026-12-07"
+  },
+  {
+    "id": "case-6-st-3",
+    "caseId": "case-6",
+    "speaker": "Amara Ndiaye",
+    "speakerType": "witness",
+    "statement": "The lady asked for monkshood — real monkshood. I told her it was poisonous. She said \"decorative only\". I wrote it in my receipts book.",
+    "context": "Formal witness statement",
+    "recordedDate": "2026-12-09"
+  },
+  {
+    "id": "case-6-st-4",
+    "caseId": "case-6",
+    "speaker": "Bastien Hale",
+    "speakerType": "suspect",
+    "statement": "Celeste and I fought with words, not chemistry. If I wanted her gone I would have out-written her, not out-poisoned her.",
+    "context": "Telephone interview",
+    "recordedDate": "2026-12-08"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "culpritId": "case-2-sus-3",
+  "culpritName": "Darius Cole",
+  "explanation": "Darius Cole, the private courier, took Whitmore. He was the only person with a key to the building's service entrance (he delivered there weekly), his torn courier uniform was in the stairwell bin, and his phone was remotely wiped 26 minutes after the disappearance. The burner phone he signed for was never delivered — he kept it to coordinate the abduction and then disposed of it. Iris Novak's badge anomaly and Marsh's forged signature belong to other cases.",
+  "keyClues": [
+    "Cole's torn courier uniform found in the stairwell bin",
+    "Cole signed for a burner phone that was never delivered",
+    "Cole's phone wiped remotely 26 minutes after the disappearance",
+    "Blood residue and broken fingernail match Whitmore on the stairwell railing"
+  ]
+}

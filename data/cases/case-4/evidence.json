@@ -1,0 +1,93 @@
+[
+  {
+    "id": "case-4-ev-1",
+    "caseId": "case-4",
+    "name": "Cut scaffold safety chain",
+    "description": "The restoration scaffold's safety chain was cut, not unfastened — with a bolt cutter.",
+    "discoveryLocation": "Restoration wing scaffold",
+    "discoveryDate": "2026-11-07",
+    "connectedPerson": "Unknown",
+    "importance": "critical",
+    "relatedSuspectId": "case-4-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "The bolt cutter was signed out of the tool room by Edwin Marsh the night before."
+  },
+  {
+    "id": "case-4-ev-2",
+    "caseId": "case-4",
+    "name": "Tool-room log with Marsh's signature",
+    "description": "The tool-room sign-out log shows Marsh's signature releasing a bolt cutter the night before the death.",
+    "discoveryLocation": "Gallery tool room",
+    "discoveryDate": "2026-11-08",
+    "connectedPerson": "Edwin Marsh",
+    "importance": "critical",
+    "relatedSuspectId": "case-4-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "Marsh never mentioned signing out the tool. His \"family emergency\" is contradicted by this."
+  },
+  {
+    "id": "case-4-ev-3",
+    "caseId": "case-4",
+    "name": "Missing restoration journal",
+    "description": "Fontana's personal restoration journal, which identified every swap via his hidden monograms, is missing from his locked desk.",
+    "discoveryLocation": "Fontana's desk, restoration wing",
+    "discoveryDate": "2026-11-07",
+    "connectedPerson": "Aurelio Fontana",
+    "importance": "critical",
+    "relatedSuspectId": "case-4-sus-2",
+    "supportType": "supports",
+    "hiddenClue": "The journal would have named the buyer — Anton Krail."
+  },
+  {
+    "id": "case-4-ev-4",
+    "caseId": "case-4",
+    "name": "Marsh's phone tower pings",
+    "description": "Marsh's phone pinged local towers all evening during his claimed \"family emergency\" out of the city.",
+    "discoveryLocation": "Phone carrier records",
+    "discoveryDate": "2026-11-10",
+    "connectedPerson": "Edwin Marsh",
+    "importance": "high",
+    "relatedSuspectId": "case-4-sus-1",
+    "supportType": "contradicts",
+    "hiddenClue": "The pings place him within a mile of the gallery at the estimated time of death."
+  },
+  {
+    "id": "case-4-ev-5",
+    "caseId": "case-4",
+    "name": "Reyes's photograph of the tool log",
+    "description": "Camille Reyes photographed the tool-room log the morning after the death, capturing Marsh's signature.",
+    "discoveryLocation": "Camille Reyes's phone",
+    "discoveryDate": "2026-11-09",
+    "connectedPerson": "Camille Reyes",
+    "importance": "high",
+    "relatedSuspectId": "case-4-sus-5",
+    "supportType": "supports",
+    "hiddenClue": "She took the photo but was too frightened to give it to police until formally interviewed."
+  },
+  {
+    "id": "case-4-ev-6",
+    "caseId": "case-4",
+    "name": "Krail's cloned SIM record",
+    "description": "Anton Krail's phone was in Greywall the night of the death while he was supposedly in Vienna — a cloned SIM or a lie.",
+    "discoveryLocation": "Phone carrier records",
+    "discoveryDate": "2026-11-12",
+    "connectedPerson": "Anton Krail",
+    "importance": "high",
+    "relatedSuspectId": "case-4-sus-6",
+    "supportType": "contradicts",
+    "hiddenClue": "The Vienna auction records are genuine — but someone used his SIM in Greywall the same night."
+  },
+  {
+    "id": "case-4-ev-7",
+    "caseId": "case-4",
+    "name": "Gallery sale agreement",
+    "description": "Adele Fontana had signed the gallery's sale agreement the day before her husband's death — a sale the death invalidated.",
+    "discoveryLocation": "Gallery legal files",
+    "discoveryDate": "2026-11-11",
+    "connectedPerson": "Adele Fontana",
+    "importance": "medium",
+    "relatedSuspectId": "case-4-sus-2",
+    "supportType": "contradicts",
+    "hiddenClue": "The sale would have exposed the forgeries; the death stopped it and preserved the secret."
+  }
+]

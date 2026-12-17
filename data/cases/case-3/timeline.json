@@ -1,0 +1,62 @@
+[
+  {
+    "id": "case-3-tl-1",
+    "caseId": "case-3",
+    "date": "2026-07-12",
+    "time": "22:00",
+    "title": "Novak begins approved leave",
+    "description": "Iris Novak starts a week of approved leave — the exfiltration begins the same night.",
+    "kind": "status",
+    "peopleInvolved": "Iris Novak"
+  },
+  {
+    "id": "case-3-tl-2",
+    "caseId": "case-3",
+    "date": "2026-07-12",
+    "time": "23:15",
+    "title": "Tailgating at R-42",
+    "description": "Badge log records two entries in the same second — Novak's badge followed by Hrubý's master key.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Iris Novak, Pavel Hrubý"
+  },
+  {
+    "id": "case-3-tl-3",
+    "caseId": "case-3",
+    "date": "2026-07-13",
+    "time": "00:30",
+    "title": "Relay installed and active",
+    "description": "Firmware logs show the relay going active in rack R-42, exfiltrating in encrypted bursts.",
+    "kind": "incident",
+    "peopleInvolved": "Unknown"
+  },
+  {
+    "id": "case-3-tl-4",
+    "caseId": "case-3",
+    "date": "2026-07-14",
+    "time": "09:00",
+    "title": "Novak files IT complaint",
+    "description": "Novak files her \"badge glitch\" complaint — one day AFTER the first exfiltration, covering the tailgating logs.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Iris Novak, IT helpdesk"
+  },
+  {
+    "id": "case-3-tl-5",
+    "caseId": "case-3",
+    "date": "2026-07-23",
+    "time": "09:45",
+    "title": "Cipher traffic intercepted",
+    "description": "Network monitoring flags the unusual encrypted bursts, triggering the investigation.",
+    "kind": "status",
+    "peopleInvolved": "Network monitoring"
+  },
+  {
+    "id": "case-3-tl-6",
+    "caseId": "case-3",
+    "date": "2026-08-11",
+    "time": "16:20",
+    "title": "Relay recovered in raid",
+    "description": "Physical raid on rack R-42 recovers the malicious relay device intact.",
+    "kind": "evidence",
+    "peopleInvolved": "Police, security team"
+  }
+]

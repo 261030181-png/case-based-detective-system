@@ -1,0 +1,62 @@
+[
+  {
+    "id": "case-2-tl-1",
+    "caseId": "case-2",
+    "date": "2026-10-15",
+    "time": "14:00",
+    "title": "Whitmore emails draft testimony to journalist",
+    "description": "Whitmore sends Felix Grant her draft testimony \"for safekeeping\" — two days before she vanishes.",
+    "kind": "status",
+    "peopleInvolved": "Dana Whitmore, Felix Grant"
+  },
+  {
+    "id": "case-2-tl-2",
+    "caseId": "case-2",
+    "date": "2026-10-17",
+    "time": "16:02",
+    "title": "Ashworth cancels meeting",
+    "description": "Councillor Ashworth cancels his scheduled meeting with Whitmore from his own login.",
+    "kind": "incident",
+    "peopleInvolved": "Reginald Ashworth"
+  },
+  {
+    "id": "case-2-tl-3",
+    "caseId": "case-2",
+    "date": "2026-10-17",
+    "time": "22:40",
+    "title": "Delivery man seen in stairwell",
+    "description": "Sister Magdalene's diary records \"a delivery man, tall, carrying something heavy\" in the stairwell.",
+    "kind": "incident",
+    "peopleInvolved": "Sister Magdalene Ruth, unknown man"
+  },
+  {
+    "id": "case-2-tl-4",
+    "caseId": "case-2",
+    "date": "2026-10-17",
+    "time": "22:47",
+    "title": "Thud and a door",
+    "description": "The neighbour's diary records \"a loud thud and a door\" — the estimated time of the abduction.",
+    "kind": "incident",
+    "peopleInvolved": "Unknown"
+  },
+  {
+    "id": "case-2-tl-5",
+    "caseId": "case-2",
+    "date": "2026-10-17",
+    "time": "23:13",
+    "title": "Cole's phone wiped remotely",
+    "description": "Cole's phone is remotely wiped 26 minutes after the disappearance, from an account only he controlled.",
+    "kind": "breakthrough",
+    "peopleInvolved": "Darius Cole"
+  },
+  {
+    "id": "case-2-tl-6",
+    "caseId": "case-2",
+    "date": "2026-10-18",
+    "time": "06:20",
+    "title": "Apartment found searched",
+    "description": "Whitmore's apartment is found ransacked — cushions slashed, filing cabinet overturned, laptop missing.",
+    "kind": "status",
+    "peopleInvolved": "Police, Tobias Grimley"
+  }
+]

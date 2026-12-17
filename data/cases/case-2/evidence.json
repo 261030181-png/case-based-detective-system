@@ -1,0 +1,93 @@
+[
+  {
+    "id": "case-2-ev-1",
+    "caseId": "case-2",
+    "name": "Torn courier uniform",
+    "description": "A grey-blue courier jacket with orange piping, torn, recovered from the stairwell bin.",
+    "discoveryLocation": "Nightvale Heights stairwell bin",
+    "discoveryDate": "2026-10-19",
+    "connectedPerson": "Darius Cole",
+    "importance": "critical",
+    "relatedSuspectId": "case-2-sus-3",
+    "supportType": "supports",
+    "hiddenClue": "Name tape reads D. COLE. Fibres match the stairwell railing where the blood was found."
+  },
+  {
+    "id": "case-2-ev-2",
+    "caseId": "case-2",
+    "name": "Broken fingernail with blood residue",
+    "description": "A fingernail with blood residue on the stairwell railing, matching Whitmore's DNA.",
+    "discoveryLocation": "Stairwell railing, 4th floor",
+    "discoveryDate": "2026-10-18",
+    "connectedPerson": "Dana Whitmore",
+    "importance": "critical",
+    "relatedSuspectId": "case-2-sus-3",
+    "supportType": "supports",
+    "hiddenClue": "Skin cells under the nail match Cole's DNA profile."
+  },
+  {
+    "id": "case-2-ev-3",
+    "caseId": "case-2",
+    "name": "Unsigned boiler log",
+    "description": "The boiler maintenance log for the night is unsigned — the first gap in nine years of records.",
+    "discoveryLocation": "Building basement",
+    "discoveryDate": "2026-10-20",
+    "connectedPerson": "Tobias Grimley",
+    "importance": "high",
+    "relatedSuspectId": "case-2-sus-4",
+    "supportType": "contradicts",
+    "hiddenClue": "Grimley claims he was doing boiler maintenance — the unsigned log breaks his alibi."
+  },
+  {
+    "id": "case-2-ev-4",
+    "caseId": "case-2",
+    "name": "Sister Magdalene's diary",
+    "description": "A nine-year diary of building noises. Entry at 22:47 records \"a loud thud and a door\"; at 22:40, \"a delivery man\".",
+    "discoveryLocation": "Apartment 6D",
+    "discoveryDate": "2026-10-19",
+    "connectedPerson": "Sister Magdalene Ruth",
+    "importance": "critical",
+    "relatedSuspectId": "case-2-sus-5",
+    "supportType": "supports",
+    "hiddenClue": "Her description of \"grey-blue with orange piping\" matches the torn uniform in the bin."
+  },
+  {
+    "id": "case-2-ev-5",
+    "caseId": "case-2",
+    "name": "Undelivered burner phone record",
+    "description": "A burner phone signed for by Cole, never scanned at its destination address.",
+    "discoveryLocation": "Courier depot records",
+    "discoveryDate": "2026-10-21",
+    "connectedPerson": "Darius Cole",
+    "importance": "critical",
+    "relatedSuspectId": "case-2-sus-3",
+    "supportType": "contradicts",
+    "hiddenClue": "The delivery address was Cole's own van — he signed it to himself."
+  },
+  {
+    "id": "case-2-ev-6",
+    "caseId": "case-2",
+    "name": "Deleted text thread (recovered)",
+    "description": "Yasmin Haddad deleted a text thread with Whitmore from the day of the disappearance. Work server drafts survive.",
+    "discoveryLocation": "Council work server",
+    "discoveryDate": "2026-10-22",
+    "connectedPerson": "Yasmin Haddad",
+    "importance": "high",
+    "relatedSuspectId": "case-2-sus-2",
+    "supportType": "contradicts",
+    "hiddenClue": "The drafts show Whitmore telling Haddad: \"You are a witness, not a target.\""
+  },
+  {
+    "id": "case-2-ev-7",
+    "caseId": "case-2",
+    "name": "Cancelled calendar meeting",
+    "description": "Ashworth's office calendar shows a meeting with Whitmore cancelled the afternoon before she vanished.",
+    "discoveryLocation": "Council office calendar server",
+    "discoveryDate": "2026-10-23",
+    "connectedPerson": "Reginald Ashworth",
+    "importance": "medium",
+    "relatedSuspectId": "case-2-sus-1",
+    "supportType": "supports",
+    "hiddenClue": "The cancellation was made from Ashworth's own login at 16:02 that day."
+  }
+]

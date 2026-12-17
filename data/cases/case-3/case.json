@@ -1,0 +1,24 @@
+{
+  "id": "case-3",
+  "title": "The Meridian Cipher",
+  "codename": "OPERATION MIRA-TRIGO",
+  "status": "active",
+  "priority": "critical",
+  "classification": "TOP SECRET",
+  "incident": "Encrypted relay firmware discovered in rack R-42 at Meridian Data Centre Campus B, exfiltrating national infrastructure schematics for eleven days before detection.",
+  "location": "Meridian Data Centre, Campus B, Rack R-42",
+  "incidentDate": "2026-07-23",
+  "initialReport": "Network monitoring flagged unusual encrypted bursts from Campus B. Physical raid on rack R-42 recovered a malicious relay device. The relay had been installed with a valid maintenance keycard during a two-hour window when no maintenance was scheduled.",
+  "leadInvestigator": "A. Kessler",
+  "progress": 83,
+  "lastActivity": "18 min ago",
+  "keyQuestion": "Who installed the cipher relay in rack R-42?",
+  "hints": [
+    "The relay firmware was compiled with a Czech keyboard layout — one suspect with Czech ties is a decoy; look at who benefited from the exfiltrated schematics.",
+    "The badge log shows two entries in the same second — tailgating. The second person's credentials had no business opening R-42.",
+    "The maintenance keycard used belongs to the head of physical security — who \"conveniently\" reported the badge glitch that gave him cover to enter."
+  ],
+  "opened": "2026-07-23",
+  "summary": "Malicious relay exfiltrated national infrastructure schematics from Meridian Campus B for eleven days before detection. Not a murder — a sabotage and espionage case.",
+  "backstory": "The relay firmware was written in a dialect of C with Czech comments in the source. The exfiltrated schematics concern the northern power interconnect. Someone with physical access and a grudge installed it."
+}
